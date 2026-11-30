@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+    <!-- Hexagon pattern -->
+    <pattern id="hexGrid" width="60" height="52" patternUnits="userSpaceOnUse" patternTransform="rotate(0)">
+      <path d="M30 0 L60 15 L60 37 L30 52 L0 37 L0 15 Z" fill="none" stroke="rgba(0, 212, 255, 0.25)" stroke-width="0.5"/>
+    </pattern>
+    
+    <!-- Pipe segment -->
+    <pattern id="pipes" width="100" height="100" patternUnits="userSpaceOnUse">
+      <!-- Horizontal pipe -->
+      <rect x="0" y="45" width="100" height="10" rx="5" fill="none" stroke="rgba(74, 157, 184, 0.3)" stroke-width="1"/>
+      <!-- Vertical pipe -->
+      <rect x="45" y="0" width="10" height="100" rx="5" fill="none" stroke="rgba(74, 157, 184, 0.3)" stroke-width="1"/>
+      <!-- Connection node -->
+      <circle cx="50" cy="50" r="8" fill="none" stroke="rgba(0, 212, 255, 0.35)" stroke-width="1.5"/>
+      <circle cx="50" cy="50" r="3" fill="rgba(0, 212, 255, 0.3)"/>
+    </pattern>
+  </defs>
+  
+  <!-- Background hexagon grid -->
+  <rect width="400" height="400" fill="url(#hexGrid)"/>
+  
+  <!-- Pipe overlay -->
+  <rect width="400" height="400" fill="url(#pipes)" opacity="0.7"/>
+  
+  <!-- Water droplets scattered -->
+  <g fill="none" stroke="rgba(0, 212, 255, 0.35)" stroke-width="1">
+    <!-- Large droplet top-right -->
+    <path d="M320 60 Q340 40 340 70 Q340 90 320 90 Q300 90 300 70 Q300 40 320 60" />
+    <!-- Medium droplet bottom-left -->
+    <path d="M80 320 Q95 305 95 325 Q95 340 80 340 Q65 340 65 325 Q65 305 80 320" />
+    <!-- Small droplet center -->
+    <path d="M200 200 Q210 192 210 205 Q210 215 200 215 Q190 215 190 205 Q190 192 200 200" />
+    <!-- Tiny droplets -->
+    <circle cx="150" cy="100" r="4"/>
+    <circle cx="280" cy="280" r="3"/>
+    <circle cx="50" cy="180" r="3"/>
+    <circle cx="350" cy="150" r="4"/>
+    <circle cx="120" cy="350" r="3"/>
+  </g>
+  
+  <!-- Flow lines -->
+  <g fill="none" stroke="rgba(255, 255, 255, 0.15)" stroke-width="1.5" stroke-linecap="round">
+    <path d="M0 100 Q100 80 200 100 Q300 120 400 100"/>
+    <path d="M0 200 Q150 180 250 200 Q350 220 400 200"/>
+    <path d="M0 300 Q100 320 200 300 Q300 280 400 300"/>
+  </g>
+  
+  <!-- Wrench silhouettes (very subtle, corners) -->
+  <g fill="none" stroke="rgba(255, 255, 255, 0.12)" stroke-width="2">
+    <!-- Top-left wrench outline -->
+    <path d="M20 30 L40 50 L35 55 L50 70 L45 75 L30 60 L25 65 L5 45 Z"/>
+    <!-- Bottom-right wrench outline -->
+    <path d="M380 370 L360 350 L365 345 L350 330 L355 325 L370 340 L375 335 L395 355 Z"/>
+  </g>
+  
+  <!-- Additional hexagon accents -->
+  <g fill="none" stroke="rgba(0, 212, 255, 0.2)" stroke-width="1">
+    <path d="M100 150 L115 158 L115 174 L100 182 L85 174 L85 158 Z"/>
+    <path d="M300 250 L320 260 L320 280 L300 290 L280 280 L280 260 Z"/>
+  </g>
+  
+  <!-- Connection dots grid -->
+  <g fill="rgba(0, 212, 255, 0.25)">
+    <circle cx="50" cy="50" r="2"/>
+    <circle cx="150" cy="50" r="2"/>
+    <circle cx="250" cy="50" r="2"/>
+    <circle cx="350" cy="50" r="2"/>
+    <circle cx="50" cy="150" r="2"/>
+    <circle cx="150" cy="150" r="2"/>
+    <circle cx="250" cy="150" r="2"/>
+    <circle cx="350" cy="150" r="2"/>
+    <circle cx="50" cy="250" r="2"/>
+    <circle cx="150" cy="250" r="2"/>
+    <circle cx="250" cy="250" r="2"/>
+    <circle cx="350" cy="250" r="2"/>
+    <circle cx="50" cy="350" r="2"/>
+    <circle cx="150" cy="350" r="2"/>
+    <circle cx="250" cy="350" r="2"/>
+    <circle cx="350" cy="350" r="2"/>
+  </g>
+  
+  <!-- Pipe elbow accents -->
+  <g fill="none" stroke="rgba(74, 157, 184, 0.25)" stroke-width="2" stroke-linecap="round">
+    <path d="M70 70 Q90 70 90 90"/>
+    <path d="M310 310 Q330 310 330 330"/>
+    <path d="M180 280 Q200 280 200 300"/>
+    <path d="M280 120 Q260 120 260 140"/>
+  </g>
+</svg>
